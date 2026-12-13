@@ -1,0 +1,14 @@
+
+dimension,category,percentage,total_percentage,audit_status,issue
+Gender,Male,62,100,Pass,Gender percentages total 100 percent
+Gender,Female,38,100,Pass,Gender percentages total 100 percent
+Age,18-24,18,100,Pass,Age percentages total 100 percent
+Age,25-34,26,100,Pass,Age percentages total 100 percent
+Age,35-44,24,100,Pass,Age percentages total 100 percent
+Age,45-54,14,100,Pass,Age percentages total 100 percent
+Age,55+,18,100,Pass,Age percentages total 100 percent
+Income,Premium,4,101,Review,Income percentages total 101 percent
+Income,Upper-Middle,12,101,Review,Possible rounding difference
+Income,Middle,27,101,Review,Possible rounding difference
+Income,Lower-Middle,33,101,Review,Possible rounding difference
+Income,Value,25,101,Review,Possible rounding difference

@@ -1,0 +1,17 @@
+row,site_or_app,platform,environment,media_type,reach_m,floor_cpm_inr,language,standardized_environment,environment_status,reach_verification,publisher_identity_status,commercial_status
+1,JioHotstar,Mobile OTT,"App, OTT",Video,330.0,218,"Hindi, English",App/OTT - Review Required,Review Required,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+2,JioHotstar,CTV,CTV,Video,130.4,260,"Hindi, English",CTV,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+3,facebook.com,Web,Web/mWeb,Display,315.0,80,English,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+4,whatsapp.com,Web,Web/mWeb,Display,45.0,150,English,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+5,Netflix,CTV,CTV,Video,30.0,650,"Hindi, English",CTV,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+6,bhaskar.com,Web,Web/mWeb,Display,31.5,60,Marathi,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+7,Dainik Bhaskar,App,App,Display,22.5,60,Hindi,App,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+8,Zee News,App,App,Display,9.0,60,Punjabi,App,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+9,ndtv.com,Web,Web/mWeb,Display,45.0,80,English,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+10,ndtv.in,Web,Web/mWeb,Display,18.0,60,English,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+11,NDTV,App,App,Display,12.2,80,"English, Hindi",App,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+12,Way2News,App,App,Display,13.5,60,Telugu,App,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+13,Way2News - Short News App,Mobile OTT,"App, OTT",Video,10.0,60,"Telugu, Tamil, + Hindi",App/OTT - Review Required,Review Required,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+14,dailyhunt.in,Web,Web/mWeb,Display,13.5,60,Multilingual,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+15,Roblox,App,App,Display,7.2,60,English,App,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
+16,sarkariresult.com,Web,Web/mWeb,Display,27.0,60,Hindi,Web/mWeb,Standard,Source and methodology not provided,Requires Verification,CPM and deal availability require verification
